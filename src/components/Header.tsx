@@ -8,8 +8,8 @@ const navItems = [
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 shrink-0 border-b-2 border-black bg-white">
-      <div className="flex items-center justify-between gap-4 px-6 py-5">
+    <header className="sticky top-0 z-50 shrink-0 border-b border-black bg-white">
+      <div className="flex items-center justify-between gap-4 px-6 py-3">
         <Link
           href="/products"
           className="flex items-center no-underline text-inherit"
@@ -17,8 +17,8 @@ export function Header() {
           <Image
             src="/text.png"
             alt="Ouvran Golf"
-            width={160}
-            height={80}
+            width={120}
+            height={60}
             priority
           />
         </Link>

@@ -45,8 +45,8 @@ a:visited {
 
 .btn {
   display: inline-block;
-  background: var(--surface);
-  border: 2px solid #000000;
+  background: transparent;
+  border: none;
   border-radius: 0;
   padding: 8px 18px;
   font-family: Georgia, "Times New Roman", Times, serif;
@@ -57,19 +57,14 @@ a:visited {
   line-height: 1.2;
 }
 
-.btn:hover {
-  background: #f5f5f5;
-  border: 2px dotted #000000;
-}
-
+.btn:hover,
 .btn:active {
-  background: #e0e0e0;
-  border: 2px dotted #000000;
+  text-decoration: underline;
 }
 
 header .btn {
-  padding: 5px 12px;
-  font-size: 20px;
+  padding: 4px 8px;
+  font-size: 22px;
 }
 
 .btn:disabled,
@@ -85,10 +80,19 @@ header .btn {
   }
 }
 
+.marquee {
+  cursor: pointer;
+}
+
 .marquee-track {
   display: flex;
   width: max-content;
   animation: marquee 24s linear infinite;
+}
+
+.marquee:hover .marquee-track,
+.marquee:active .marquee-track {
+  animation-play-state: paused;
 }
 
 .marquee-item {

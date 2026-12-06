@@ -1,31 +1,48 @@
 import Image from "next/image";
 
+const products = [
+  {
+    name: "Driver Headcover",
+    image: "/driver-01.png",
+    alt: "Driver headcover",
+  },
+  {
+    name: "Fairway Wood Headcover",
+    image: "/driver-01.png",
+    alt: "Fairway wood headcover",
+  },
+];
+
 export default function ProductsPage() {
   return (
-    <div className="mx-auto max-w-2xl">
-      <section className="content-title-wrap px-6 pt-6 pb-2">
-        <h1 className="content-title">Products</h1>
-      </section>
+    <div className="h-full min-h-0 grid grid-cols-1 sm:grid-cols-2 border border-black">
+      {products.map((product, index) => (
+        <article
+          key={product.name}
+          className={`flex min-h-0 flex-col gap-4 p-6 sm:p-8 ${
+            index === 0
+              ? "border-b border-black sm:border-b-0 sm:border-r"
+              : ""
+          }`}
+        >
+          <div className="flex min-h-0 flex-1 items-center justify-center">
+            <Image
+              src={product.image}
+              alt={product.alt}
+              width={320}
+              height={240}
+              className="max-h-full w-auto object-contain"
+            />
+          </div>
 
-      <section className="px-6 py-8">
-        <article className="flex flex-col gap-8 sm:flex-row sm:items-start">
-          <Image
-            src="/driver-01.png"
-            alt="Driver headcover placeholder"
-            width={200}
-            height={150}
-            className="shrink-0 bg-white"
-          />
-
-          <div className="flex flex-col gap-4">
-            <p className="m-0 text-[#666]">Driver Headcover #1</p>
-
-            <button type="button" className="btn btn-disabled w-fit" disabled>
+          <div className="flex shrink-0 flex-col items-center gap-1 text-center">
+            <p className="m-0 text-[22px]">{product.name}</p>
+            <button type="button" className="btn btn-disabled" disabled>
               Join waiting list
             </button>
           </div>
         </article>
-      </section>
+      ))}
     </div>
   );
 }

@@ -1,10 +1,6 @@
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl">
-      <section className="content-title-wrap px-6 pt-6 pb-2">
-        <h1 className="content-title">About</h1>
-      </section>
-
       <section className="flex flex-col gap-6 px-6 py-8">
         <p className="m-0">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
