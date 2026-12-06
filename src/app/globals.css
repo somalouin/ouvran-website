@@ -87,7 +87,7 @@ header .btn {
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: marquee 24s linear infinite;
+  animation: marquee 40s linear infinite;
 }
 
 .marquee:hover .marquee-track,
@@ -98,8 +98,8 @@ header .btn {
 .marquee-item {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding-right: 48px;
+  gap: 80px;
+  padding-right: 80px;
   font-size: 22px;
   line-height: 1;
   white-space: nowrap;
