@@ -15,7 +15,7 @@ const products = [
 
 export default function ProductsPage() {
   return (
-    <div className="grid h-full min-h-0 grid-cols-1 border-x-2 border-black lg:grid-cols-2">
+    <div className="grid min-h-full grid-cols-1 border-x-2 border-black lg:grid-cols-2">
       {products.map((product, index) => (
         <article
           key={product.name}
