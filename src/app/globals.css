@@ -9,7 +9,7 @@
 }
 
 @theme inline {
-  --font-sans: Georgia, "Times New Roman", Times, serif;
+  --font-sans: var(--font-space-grotesk), ui-sans-serif, sans-serif;
 }
 
 * {
@@ -25,7 +25,7 @@ body {
   min-height: 100vh;
   background-color: var(--bg);
   color: var(--text);
-  font-family: Georgia, "Times New Roman", Times, serif;
+  font-family: var(--font-space-grotesk), ui-sans-serif, sans-serif;
   font-size: 20px;
   line-height: 1.5;
 }
@@ -49,7 +49,7 @@ a:visited {
   border: none;
   border-radius: 0;
   padding: 8px 18px;
-  font-family: Georgia, "Times New Roman", Times, serif;
+  font-family: var(--font-space-grotesk), ui-sans-serif, sans-serif;
   font-size: 18px;
   color: var(--text);
   text-decoration: none;

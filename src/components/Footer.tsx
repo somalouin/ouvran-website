@@ -6,9 +6,9 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="sticky bottom-0 z-50 shrink-0 bg-[#051230] text-white">
+    <footer className="sticky bottom-0 z-50 shrink-0 bg-[#C2612C] text-white">
       <div
-        className="marquee border-t border-black bg-[#051230] py-2 overflow-hidden"
+        className="marquee border-t-2 border-black bg-[#C2612C] py-2 overflow-hidden"
         aria-hidden
       >
         <div className="marquee-track">
@@ -27,7 +27,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-black px-6 py-2 text-center text-base text-white/70">
+      <div className="px-6 py-2 text-center text-base text-white/70">
         © {year} Ouvran Golf
       </div>
     </footer>

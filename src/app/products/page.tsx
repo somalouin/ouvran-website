@@ -8,31 +8,56 @@ const products = [
   },
   {
     name: "Fairway Wood Headcover",
-    image: "/driver-01.png",
+    image: null,
     alt: "Fairway wood headcover",
   },
 ];
 
 export default function ProductsPage() {
   return (
-    <div className="h-full min-h-0 grid grid-cols-1 sm:grid-cols-2 border border-black">
+    <div className="grid h-full min-h-0 grid-cols-1 border-x-2 border-black lg:grid-cols-2">
       {products.map((product, index) => (
         <article
           key={product.name}
           className={`flex min-h-0 flex-col gap-4 p-6 sm:p-8 ${
             index === 0
-              ? "border-b border-black sm:border-b-0 sm:border-r"
+              ? "border-b-2 border-black lg:border-b-0 lg:border-r-2"
               : ""
           }`}
         >
-          <div className="flex min-h-0 flex-1 items-center justify-center">
-            <Image
-              src={product.image}
-              alt={product.alt}
-              width={320}
-              height={240}
-              className="max-h-full w-auto object-contain"
-            />
+          <div className="relative flex min-h-0 flex-1 items-center justify-center">
+            {product.image ? (
+              <Image
+                src={product.image}
+                alt={product.alt}
+                width={320}
+                height={240}
+                className="max-h-full w-auto object-contain"
+              />
+            ) : (
+              <svg
+                viewBox="0 0 320 320"
+                width={320}
+                height={320}
+                aria-hidden
+                className="h-auto max-h-full w-auto max-w-full"
+              >
+                <text
+                  x="160"
+                  y="160"
+                  textAnchor="middle"
+                  dominantBaseline="central"
+                  fontSize={360}
+                  fill="currentColor"
+                >
+                  ?
+                </text>
+              </svg>
+            )}
+
+            <span className="pointer-events-none absolute top-1 right-1 -rotate-6 select-none border-2 border-black bg-[#C2612C] px-2 py-0.5 text-sm font-semibold tracking-wide text-white shadow-[2px_2px_0_0_#000] sm:top-2 sm:right-2 sm:px-3 sm:py-1 sm:text-base sm:shadow-[3px_3px_0_0_#000]">
+              * coming soon! *
+            </span>
           </div>
 
           <div className="flex shrink-0 flex-col items-center gap-1 text-center">
