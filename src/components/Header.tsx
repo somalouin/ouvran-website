@@ -13,7 +13,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 shrink-0 border-b-2 border-black bg-white">
+    <header className="sticky top-0 z-50 shrink-0 border-b-2 border-black bg-[#40456A] text-[#F99D1B]">
       <div className="flex items-center justify-between gap-4 px-6 py-3">
         <Link
           href="/products"
@@ -21,17 +21,18 @@ export function Header() {
           onClick={() => setOpen(false)}
         >
           <Image
-            src="/text.png"
+            src="/ouvran.svg"
             alt="Ouvran Golf"
-            width={120}
-            height={60}
+            width={165}
+            height={20}
             priority
+            className="h-auto w-[165px]"
           />
         </Link>
 
         <button
           type="button"
-          className="lg:hidden flex h-10 w-10 items-center justify-center border-2 border-black bg-transparent p-0 text-inherit"
+          className="lg:hidden flex h-10 w-10 items-center justify-center bg-transparent p-0 text-inherit"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -72,12 +73,12 @@ export function Header() {
       >
         <nav
           id="mobile-nav"
-          className={`border-y-2 border-black bg-[#C2612C] px-6 py-3 transition-transform duration-200 ease-out ${
+          className={`border-y-2 border-black bg-[#40456A] text-[#F99D1B] transition-transform duration-200 ease-out ${
             open ? "translate-y-0" : "-translate-y-full"
           }`}
           aria-label="Main navigation"
         >
-          <ul className="m-0 flex list-none flex-col gap-1 p-0">
+          <ul className="m-0 flex list-none flex-col divide-y-2 divide-black p-0">
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link

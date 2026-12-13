@@ -65,6 +65,7 @@ a:visited {
 header .btn {
   padding: 4px 8px;
   font-size: 22px;
+  color: inherit;
 }
 
 .btn:disabled,
@@ -90,9 +91,17 @@ header .btn {
   animation: marquee 40s linear infinite;
 }
 
-.marquee:hover .marquee-track,
-.marquee:active .marquee-track {
-  animation-play-state: paused;
+@media (hover: hover) {
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+#mobile-nav .btn {
+  display: block;
+  width: 100%;
+  padding: 12px 24px;
+  color: #f99d1b;
 }
 
 .marquee-item {

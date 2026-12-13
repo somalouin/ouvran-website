@@ -15,7 +15,7 @@ const products = [
 
 export default function ProductsPage() {
   return (
-    <div className="grid min-h-full grid-cols-1 border-x-2 border-black lg:grid-cols-2">
+    <div className="grid min-h-full grid-cols-1 border-black lg:grid-cols-2 lg:border-x-2">
       {products.map((product, index) => (
         <article
           key={product.name}
@@ -55,7 +55,7 @@ export default function ProductsPage() {
               </svg>
             )}
 
-            <span className="pointer-events-none absolute top-1 right-1 -rotate-6 select-none border-2 border-black bg-[#C2612C] px-2 py-0.5 text-sm font-semibold tracking-wide text-white shadow-[2px_2px_0_0_#000] sm:top-2 sm:right-2 sm:px-3 sm:py-1 sm:text-base sm:shadow-[3px_3px_0_0_#000]">
+            <span className="pointer-events-none absolute top-1 right-1 -rotate-6 select-none border-2 border-black bg-[#40456A] px-2 py-0.5 text-sm font-semibold tracking-wide text-[#F99D1B] shadow-[2px_2px_0_0_#000] sm:top-2 sm:right-2 sm:px-3 sm:py-1 sm:text-base sm:shadow-[3px_3px_0_0_#000]">
               * coming soon! *
             </span>
           </div>

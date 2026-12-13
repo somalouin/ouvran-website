@@ -5,7 +5,7 @@ const marqueeItems = Array.from({ length: 8 }, (_, index) => index);
 export function Carousel() {
   return (
     <div
-      className="marquee shrink-0 overflow-hidden border-b-2 border-black bg-[#C2612C] py-2 text-white"
+      className="marquee shrink-0 overflow-hidden border-t-2 border-black bg-[#40456A] py-1.5 text-[#F99D1B]"
       aria-hidden
     >
       <div className="marquee-track">
@@ -14,8 +14,8 @@ export function Carousel() {
             <Image
               src="/icon-header.svg"
               alt=""
-              width={36}
-              height={36}
+              width={24}
+              height={24}
               className="shrink-0"
             />
             <span className="lowercase">ouvran golf</span>
